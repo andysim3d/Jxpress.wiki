@@ -1,4 +1,4 @@
-```
+```java
 jettyServer() // create a jetty server instance
 
 get(String url, Controller controller) // register controller to url with get method only.
