@@ -1,5 +1,5 @@
 here is a sample code about how to run a server.
-```
+```java
 public static void main(String[] args) throws Exception {
         try {
             WebServer.jettyServer().get("/", new JSONController() {
